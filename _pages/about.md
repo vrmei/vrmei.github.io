@@ -8,39 +8,42 @@ redirect_from:
   - /about.html
 ---
 
-{% if site.google_scholar_stats_use_cdn %}
-{% assign gsDataBaseUrl = "https://cdn.jsdelivr.net/gh/" | append: site.repository | append: "@" %}
-{% else %}
-{% assign gsDataBaseUrl = "https://raw.githubusercontent.com/" | append: site.repository | append: "/" %}
-{% endif %}
-{% assign url = gsDataBaseUrl | append: "google-scholar-stats/gs_data_shieldsio.json" %}
-
 <span class='anchor' id='about-me'></span>
 
-I am a **2025 master's graduate from the University of Chinese Academy of Sciences (UCAS)**, currently a **Research Intern at the Max Planck Institute for Security and Privacy (MPI-SP)**, working under the supervision of [**Prof. Thorsten Holz**](https://www.mpi-sp.org/holz).
+I’m **Qiqi Liu**, a researcher working on **trustworthy AI and the security of LLM-based systems**. I earned my M.Eng. in Electronic and Information Engineering from the University of Chinese Academy of Sciences (UCAS).
 
-My research investigates the **safety, robustness, and trustworthiness of LLM-integrated systems**, with a focus on **multi-agent architectures** and **adversarial evaluation**. I am particularly interested in characterizing attacks along a continuous **syntactic–semantic spectrum** and developing adaptive defenses that respond to the interpretation depth each threat requires. A representative line of work is the **"Capability Paradox"** in hierarchical multi-agent systems — showing that *stronger* auditor LLMs can paradoxically *reduce* overall system security by expanding the attack surface through cross-context instruction handling.
+My research asks when several AI agents provide independent evidence and when they simply reinforce the same mistake. In [**The Capability Paradox**](https://arxiv.org/abs/2605.17480), I study how confident judgments spread through multi-agent systems and how reviewers with complementary strengths can improve reliability. I also work on evaluating security systems under changing conditions, from language-model agents to in-vehicle networks.
 
-This security focus is grounded in an extensive engineering background in **generative AI**. Through research and internships at **China Telecom (TeleAI)**, **Alibaba**, and **Meizu**, I have built and fine-tuned diffusion and video-synthesis models (CogVideoX, SDXL, DiT) and vision-language models (Qwen-VL-Chat, GLM4V) at scale — giving me a deep, systems-level understanding of the very models I now aim to secure.
+Before focusing on AI security, I worked on video generation and vision–language models at China Telecom (TeleAI), Alibaba, and Meizu.
 
-📄 **[Curriculum Vitae (PDF)](files/CV_Qiqi_Liu.pdf)**
+📄 **[Curriculum Vitae (PDF)](files/CV_Qiqi_Liu.pdf)** · **[Google Scholar: Publications and Citations]({{ site.author.googlescholar }})**
 
-<img src="https://img.shields.io/endpoint?url={{ url }}&logo=Google%20Scholar&labelColor=f6f6f6&color=9cf&style=flat&label=citations">
+## Research Collaborations
 
-# 📝 Publications 
+- **University of Padua · SPRITZ Security and Privacy Research Group:** I collaborate with [Mauro Conti](https://www.math.unipd.it/~conti/) and Alessandro Brighente on how reasoning affects the reliability of LLM-based security checks.
+- **KAUST:** I collaborate with [Di Wang](https://cemse.kaust.edu.sa/profiles/di-wang) on how communication topology shapes the reliability of multi-agent LLM systems and how errors propagate through them.
+- **Max Planck Institute for Security and Privacy (MPI-SP):** I previously collaborated with [Thorsten Holz](https://www.mpi-sp.org/holz) on multi-agent LLM security and the reliability of AI reviewers.
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">NeurIPS 2026 (Under Review)</div><img src='images/architecture.png' alt="sym" width="100%"></div></div>
+# 📝 Publications
+
+### Recent publication
+
+- **CipherSight** · **Accepted, AAAI-27 Main Track.** Second author; contributed to model design, baseline experiments, and manuscript writing. [arXiv preprint](https://arxiv.org/abs/2608.13905)
+
+### Preprints and other work
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Preprint</div><img src='images/architecture.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 [The Capability Paradox: How Smarter Auditors Make Multi-Agent Systems Less Secure](https://arxiv.org/abs/2605.17480)
 
-**Qiqi Liu**, Thorsten Holz, Runhan Song, Shilin Ye
+**Qiqi Liu**, Runhan Song, Shilin Ye
 
-*Submitted to NeurIPS 2026 — LLM Robustness & Multi-Agent Security.* Lead & corresponding author: proposed the capability paradox framework, and led experimental design, evaluation, and writing.
+First author. I led the research design and evaluation of how confident judgments propagate through multi-agent systems.
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">IEEE TIFS (Under Revision)</div><img src='images/mamba.png' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Preprint</div><img src='images/mamba.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 [MIDS: Detecting Stealthy Masquerade and Tampering Attacks on CAN Bus via Bidirectional Mamba](https://arxiv.org/abs/2606.18599)
@@ -51,7 +54,7 @@ This security focus is grounded in an extensive engineering background in **gene
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Computer Networks (Under Review)</div><img src='images/mo.png' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Research manuscript</div><img src='images/mo.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 MGCL: Tor Website Fingerprinting for Reload Scenario
@@ -59,6 +62,8 @@ MGCL: Tor Website Fingerprinting for Reload Scenario
 Runhan Song, **Qiqi Liu**, Jiawei Yin, Liang Meng, Lei Cui, Wei Wang, Zhi Ding, Lun Li, Zhuo Hao
 </div>
 </div>
+
+### Other publications
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">WCMC 2021</div><img src='images/privacy.jpg' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
@@ -88,7 +93,6 @@ Wenlei Ouyang, Meng Li, **Qiqi Liu**, Jianchao Wang
 </div>
 
 # 🔬 Research Experience
-- *2026.02 - Present*, **Max Planck Institute for Security and Privacy (MPI-SP)**, Research Intern (Remote). Advisor: Prof. Thorsten Holz. Multi-agent system security & adversarial evaluation of tool-integrated LLM agents.
 - *2024.10 - 2025.04*, **China Telecom (TeleAI), EVOL Lab**, AIGC Research Intern. Depth-conditioned, fidelity-preserving video synthesis; ControlNeXt + CogVideoX on 720K clips (~7TB), distributed training on 4×8×H100.
 - *2024.06 - 2024.10*, **Alibaba Group, AI Algorithm Department**, AIGC Research Intern. Style-image synthesis and multimodal fine-tuning (SDXL, DiT); LoRA on image–text pairs.
 - *2024.03 - 2024.06*, **Meizu Technology, AI Vision Algorithm Department**, AI Algorithm Intern. Assistive phone-UI agents; vision-language models (Qwen-VL-Chat, GLM4V) and a verifiable OCR + detection + LLM framework.
