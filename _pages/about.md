@@ -16,7 +16,7 @@ My research asks when several AI agents provide independent evidence and when th
 
 Before focusing on AI security, I worked on video generation and vision–language models at China Telecom (TeleAI), Alibaba, and Meizu.
 
-📄 **[Curriculum Vitae (PDF)](files/CV_Qiqi_Liu.pdf)** · [![Google Scholar: 38 citations](https://img.shields.io/badge/citations-38-9cf?logo=google-scholar&labelColor=f6f6f6&style=flat)]({{ site.author.googlescholar }}) <small>(as of 2026-06-16)</small>
+📄 **[Curriculum Vitae (PDF)](files/CV_Qiqi_Liu.pdf)** · <a href="{{ site.author.googlescholar }}" aria-label="Google Scholar: 38 citations" style="display:inline-flex;vertical-align:middle;border-radius:3px;overflow:hidden;font:12px/20px Arial,sans-serif;color:#26354a;text-decoration:none;white-space:nowrap"><span style="padding:0 6px;background:#f0f0f0">Google Scholar · citations</span><strong style="padding:0 6px;background:#99ccff">38</strong></a> <small>(as of 2026-06-16)</small>
 
 ## Research Collaborations
 
